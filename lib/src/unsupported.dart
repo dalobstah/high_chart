@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///
 /// A Chart library for Flutter based on [High Charts (.JS)](https://www.highcharts.com/).
